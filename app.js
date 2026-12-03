@@ -6,13 +6,13 @@ const PAYSTACK_PUBLIC_KEY = 'pk_test_2cdae7f107e078aef34b0fad15af0a19aed0f3be';
 // image = path to a PNG in the images folder. If the file is missing, a letter tile shows instead.
 const products = [
   { id: 1, name: 'Canvas Tote Bag',    image: 'images/tote-bag.jpeg',     desc: 'Sturdy everyday carry.',    price: 8500,  more: 'Heavy cotton canvas with an inside pocket and reinforced handles. Holds up to 10kg and folds flat when empty.' },
-  { id: 2, name: 'Steel Water Bottle', image: 'images/water-bottle.png', desc: 'Keeps drinks cold 24h.',    price: 12000, more: 'Double-wall stainless steel, 750ml. Keeps drinks cold for 24 hours or hot for 12. Leak-proof lid.' },
-  { id: 3, name: 'Wireless Earbuds',   image: 'images/earbuds.png',      desc: 'Clear sound, 20h battery.', price: 25000, more: 'Bluetooth 5.3 earbuds with a charging case. 5 hours per charge, 20 hours with the case. Splash resistant.' },
-  { id: 4, name: 'Desk Lamp',          image: 'images/desk-lamp.png',    desc: 'Soft, adjustable light.',   price: 18500, more: 'LED lamp with three brightness levels and a bendable neck. USB powered, so it works with a power bank.' },
-  { id: 5, name: 'Notebook Set',       image: 'images/notebooks.png',    desc: 'Three lined notebooks.',    price: 4500,  more: 'Three A5 notebooks, 80 lined pages each, with thick paper that takes ink without bleeding through.' },
-  { id: 6, name: 'Phone Stand',        image: 'images/phone-stand.png',  desc: 'Folds flat, fits a bag.',   price: 6000,  more: 'Aluminium stand that fits any phone or small tablet. Three angles, non-slip pads, folds flat.' },
-  { id: 7, name: 'Cotton Cap',         image: 'images/cap.png',          desc: 'Adjustable, breathable.',   price: 7000,  more: '100% cotton cap with an adjustable strap. One size fits most. Washes well.' },
-  { id: 8, name: 'Power Bank 10,000',  image: 'images/power-bank.png',   desc: 'Two ports, fast charge.',   price: 21000, more: '10,000mAh battery with two USB ports and fast charging. Charges most phones about three times.' }
+  { id: 2, name: 'Steel Water Bottle', image: 'images/water-bottle.jpeg', desc: 'Keeps drinks cold 24h.',    price: 12000, more: 'Double-wall stainless steel, 750ml. Keeps drinks cold for 24 hours or hot for 12. Leak-proof lid.' },
+  { id: 3, name: 'Wireless Earbuds',   image: 'images/earbuds.jpeg',      desc: 'Clear sound, 20h battery.', price: 25000, more: 'Bluetooth 5.3 earbuds with a charging case. 5 hours per charge, 20 hours with the case. Splash resistant.' },
+  { id: 4, name: 'Desk Lamp',          image: 'images/desk-lamp.jpeg',    desc: 'Soft, adjustable light.',   price: 18500, more: 'LED lamp with three brightness levels and a bendable neck. USB powered, so it works with a power bank.' },
+  { id: 5, name: 'Notebook Set',       image: 'images/notebooks.jpeg',    desc: 'Three lined notebooks.',    price: 4500,  more: 'Three A5 notebooks, 80 lined pages each, with thick paper that takes ink without bleeding through.' },
+  { id: 6, name: 'Phone Stand',        image: 'images/phone-stand.jpeg',  desc: 'Folds flat, fits a bag.',   price: 6000,  more: 'Aluminium stand that fits any phone or small tablet. Three angles, non-slip pads, folds flat.' },
+  { id: 7, name: 'Cotton Cap',         image: 'images/cap.jpeg',          desc: 'Adjustable, breathable.',   price: 7000,  more: '100% cotton cap with an adjustable strap. One size fits most. Washes well.' },
+  { id: 8, name: 'Power Bank 10,000',  image: 'images/power-bank.jpeg',   desc: 'Two ports, fast charge.',   price: 21000, more: '10,000mAh battery with two USB ports and fast charging. Charges most phones about three times.' }
 ];
 
 /* ============ 3. SMALL HELPERS ============ */
