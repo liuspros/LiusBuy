@@ -1,0 +1,101 @@
+/* Colour tokens: change the theme here */
+:root { --black:#000; --lemon:#c8f135; --white:#fff; --ash:#e9e9e7; --ash-dark:#8d8d89; --radius:22px; }
+* { box-sizing:border-box; margin:0; }
+body { font-family:"Segoe UI",system-ui,sans-serif; background:var(--white); color:var(--black); }
+a { color:inherit; text-decoration:none; }
+
+/* Header */
+.top { background:var(--black); color:var(--white); display:flex; justify-content:space-between; align-items:center; padding:18px 6vw; }
+.logo { font-size:1.6rem; font-weight:800; }
+.logo span { color:var(--lemon); }
+.top nav { display:flex; align-items:center; gap:18px; }
+.top nav a, .top nav .user { color:var(--ash); }
+.top nav a:hover { color:var(--lemon); }
+.top nav .user { color:var(--lemon); font-weight:700; }
+.top nav .btn { padding:8px 20px; font-size:.9rem; }
+.top nav a.btn { color:var(--black); }            /* fixes the faded Sign in text */
+.cartlink b { background:var(--lemon); color:var(--black); border-radius:999px; padding:1px 8px; margin-left:6px; font-size:.8rem; }
+
+/* Buttons are pill shaped */
+.btn { display:inline-block; border:0; cursor:pointer; background:var(--lemon); color:var(--black); font:700 1rem inherit; padding:12px 28px; border-radius:999px; text-align:center; }
+.btn:hover { filter:brightness(.94); }
+.btn.dark { background:var(--black); color:var(--lemon); }
+.btn.ghost { background:var(--ash); }
+
+/* Banner: short and wide, text left, PNG right */
+.banner { position:relative; overflow:hidden; background:var(--black); height:260px; }
+.track { display:flex; height:100%; transition:transform .7s ease; }
+.slide { flex:0 0 100%; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:0 6vw; color:var(--white); }
+.slide .text { display:flex; flex-direction:column; align-items:flex-start; gap:16px; }
+.slide h2 { font-size:2.2rem; line-height:1.15; }
+.slide img { height:88%; max-width:45%; object-fit:contain; }
+.s1 { background:var(--black); } .s2 { background:#1d1d1d; } .s3 { background:var(--black); border-left:14px solid var(--lemon); }
+.s1 h2, .s3 h2 { color:var(--lemon); }
+.dots { position:absolute; bottom:14px; left:6vw; display:flex; gap:8px; }
+.dots button { width:10px; height:10px; border-radius:50%; border:0; background:var(--ash-dark); cursor:pointer; }
+.dots button.on { background:var(--lemon); width:26px; border-radius:999px; }
+
+/* Pages and product cards */
+.page { padding:48px 6vw; background:var(--ash); min-height:60vh; }
+.section-title { font-size:1.8rem; margin-bottom:24px; }
+.grid { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+.card { background:var(--white); border-radius:var(--radius); overflow:hidden; display:flex; flex-direction:column; }
+.art { position:relative; height:170px; display:grid; place-items:center; background:var(--black); color:var(--lemon); font-size:3rem; font-weight:800; overflow:hidden; }
+.art img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; padding:12px; }
+.art.loaded { background:var(--ash); }
+.art.loaded .letter { display:none; }
+.card .info { padding:18px; display:flex; flex-direction:column; gap:6px; flex:1; }
+.card h3 { font-size:1.05rem; }
+.card .desc { color:var(--ash-dark); font-size:.9rem; flex:1; }
+.card .price { font-weight:800; font-size:1.15rem; margin:6px 0 4px; }
+.card .btn { width:100%; padding:10px 16px; }
+
+/* Single product */
+.back { display:inline-block; margin-bottom:20px; font-weight:700; }
+.detail { display:grid; grid-template-columns:1fr 1fr; background:var(--white); border-radius:var(--radius); overflow:hidden; }
+.detail .art { height:auto; min-height:340px; font-size:6rem; }
+.detail .body { padding:32px; display:flex; flex-direction:column; gap:14px; justify-content:center; }
+.detail .price { font-size:1.6rem; font-weight:800; }
+.detail .more { color:#444; line-height:1.6; }
+.hint { color:var(--ash-dark); font-size:.9rem; }
+
+/* Panels: sign in, cart, checkout */
+.panel { background:var(--white); border-radius:var(--radius); padding:28px; width:100%; max-width:520px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
+.panel label { display:flex; flex-direction:column; gap:6px; font-weight:600; font-size:.9rem; }
+.panel input { padding:12px 16px; border-radius:999px; border:2px solid var(--ash); font:inherit; }
+.panel input:focus { outline:none; border-color:var(--lemon); }
+.panel .row { display:flex; justify-content:space-between; gap:12px; padding:10px 16px; background:var(--ash); border-radius:999px; font-weight:600; }
+.panel .total { background:var(--black); color:var(--lemon); }
+.error { color:#b00020; font-size:.9rem; }
+
+/* Cart */
+.cart { max-width:640px; margin:0 auto; display:flex; flex-direction:column; gap:12px; }
+.line { display:flex; align-items:center; gap:14px; background:var(--white); border-radius:var(--radius); padding:12px 16px; }
+.line .art { width:72px; height:72px; flex:none; border-radius:16px; font-size:1.6rem; }
+.line .meta { flex:1; } .line .meta p { color:var(--ash-dark); }
+.line.total { justify-content:space-between; background:var(--black); color:var(--lemon); font-size:1.2rem; }
+.qty { display:flex; align-items:center; gap:10px; font-weight:700; }
+.qty button, .rm { width:32px; height:32px; border-radius:50%; border:0; background:var(--ash); font-size:1rem; cursor:pointer; }
+.rm { background:none; color:var(--ash-dark); }
+
+.toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--black); color:var(--lemon); padding:14px 24px; border-radius:999px; max-width:90vw; text-align:center; z-index:5; }
+
+@media (max-width:900px) { .grid { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:700px) {
+  .detail { grid-template-columns:1fr; }
+  .detail .art { min-height:220px; font-size:4rem; }
+  .detail .body { padding:22px; }
+}
+@media (max-width:560px) {
+  .banner { height:190px; }
+  .slide h2 { font-size:1.25rem; }
+  .slide img { max-width:42%; }
+  .btn { padding:10px 22px; }
+  .top nav { gap:12px; }
+  .top nav .user { display:none; }
+  .grid { gap:14px; }
+  .art { height:130px; }
+  .card .info { padding:12px; }
+  .line { gap:10px; padding:10px 12px; }
+}
+@media (prefers-reduced-motion:reduce) { .track { transition:none; } }
