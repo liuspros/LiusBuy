@@ -1,6 +1,6 @@
 /* ============ 1. SETTINGS ============ */
 // Paste your Paystack TEST public key (starts with pk_test_). Never use the secret key (sk_) here.
-const PAYSTACK_PUBLIC_KEY = 'pk_test_PASTE_YOUR_KEY_HERE';
+const PAYSTACK_PUBLIC_KEY = 'pk_test_2cdae7f107e078aef34b0fad15af0a19aed0f3be';
 
 /* ============ 2. PRODUCTS (price in naira) ============ */
 // image = path to a PNG in the images folder. If the file is missing, a letter tile shows instead.
